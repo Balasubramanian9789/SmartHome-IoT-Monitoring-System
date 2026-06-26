@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8f5ef"/>
+      <stop offset="100%" stop-color="#efe5d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <text x="60" y="72" font-family="Segoe UI, Arial" font-size="38" fill="#1f1f1f" font-weight="700">Smart Home IoT Dashboard (Placeholder)</text>
+  <rect x="60" y="120" width="220" height="140" rx="16" fill="#ffffff" stroke="#d0c6b7"/>
+  <rect x="300" y="120" width="220" height="140" rx="16" fill="#ffffff" stroke="#d0c6b7"/>
+  <rect x="540" y="120" width="180" height="140" rx="16" fill="#ffffff" stroke="#d0c6b7"/>
+  <rect x="740" y="120" width="180" height="140" rx="16" fill="#ffffff" stroke="#d0c6b7"/>
+  <rect x="940" y="120" width="180" height="140" rx="16" fill="#ffffff" stroke="#d0c6b7"/>
+  <rect x="1140" y="120" width="180" height="140" rx="16" fill="#ffffff" stroke="#d0c6b7"/>
+  <rect x="60" y="290" width="920" height="520" rx="18" fill="#ffffff" stroke="#d0c6b7"/>
+  <rect x="1000" y="290" width="340" height="520" rx="18" fill="#ffffff" stroke="#d0c6b7"/>
+  <polyline points="100,710 190,640 280,660 370,580 460,620 550,520 640,560 730,500 820,540 910,480" fill="none" stroke="#b45309" stroke-width="4"/>
+  <polyline points="100,740 190,700 280,680 370,700 460,650 550,670 640,630 730,640 820,610 910,590" fill="none" stroke="#0f766e" stroke-width="4"/>
+  <text x="70" y="850" font-family="Consolas, monospace" font-size="20" fill="#57534e">Replace this placeholder with a real screenshot after deployment.</text>
+</svg>

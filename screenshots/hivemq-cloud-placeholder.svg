@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <rect width="1440" height="900" fill="#f1f8ff"/>
+  <rect x="60" y="50" width="1320" height="800" rx="16" fill="#ffffff" stroke="#bfd7ef"/>
+  <text x="100" y="120" font-family="Segoe UI, Arial" font-size="34" font-weight="700" fill="#005b94">HiveMQ Cloud Console (Placeholder)</text>
+  <rect x="100" y="160" width="1240" height="120" rx="10" fill="#eef6ff" stroke="#bfd7ef"/>
+  <rect x="100" y="300" width="400" height="510" rx="10" fill="#f8fbff" stroke="#bfd7ef"/>
+  <rect x="520" y="300" width="820" height="510" rx="10" fill="#f8fbff" stroke="#bfd7ef"/>
+  <text x="120" y="350" font-family="Consolas, monospace" font-size="22" fill="#005b94">Connected Clients</text>
+  <text x="540" y="350" font-family="Consolas, monospace" font-size="22" fill="#005b94">Topic Stream</text>
+</svg>

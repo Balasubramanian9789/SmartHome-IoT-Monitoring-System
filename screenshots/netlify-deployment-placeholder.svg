@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <rect width="1440" height="900" fill="#ecfeff"/>
+  <rect x="60" y="50" width="1320" height="800" rx="16" fill="#ffffff" stroke="#99f6e4"/>
+  <text x="100" y="120" font-family="Segoe UI, Arial" font-size="34" font-weight="700" fill="#0f766e">Netlify Deployment (Placeholder)</text>
+  <rect x="100" y="160" width="1240" height="120" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <rect x="100" y="300" width="1240" height="510" rx="10" fill="#f8fffd" stroke="#99f6e4"/>
+  <text x="120" y="230" font-family="Consolas, monospace" font-size="22" fill="#0f766e">Site Status: Published</text>
+  <text x="120" y="350" font-family="Consolas, monospace" font-size="22" fill="#115e59">Deploy history and site overview preview</text>
+</svg>

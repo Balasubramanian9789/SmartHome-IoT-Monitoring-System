@@ -1,0 +1,16 @@
+flowchart TD
+    A[Start Services] --> B[Backend app.py starts]
+    B --> C[MQTT bridge connects]
+    A --> D[Simulator sensor_sim.py starts]
+    D --> E[Publish telemetry loop]
+    E --> F[Backend ingests MQTT]
+    F --> G[Update latest state and history]
+    G --> H[Dashboard polls REST API]
+    H --> I[Render cards and chart]
+    I --> J{User sends control?}
+    J -- Yes --> K[POST /api/control]
+    K --> L[Backend publishes command topic]
+    L --> M[Simulator receives command]
+    M --> N[Simulator publishes updated status]
+    N --> F
+    J -- No --> H

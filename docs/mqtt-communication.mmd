@@ -1,0 +1,22 @@
+sequenceDiagram
+    participant Sim as Sensor Simulator
+    participant Broker as HiveMQ Cloud
+    participant Backend as Flask MQTT Bridge
+    participant UI as Dashboard
+
+    loop Every SIM_INTERVAL
+        Sim->>Broker: smarthome/sensors/temperature
+        Sim->>Broker: smarthome/sensors/humidity
+        Sim->>Broker: smarthome/status/fan|light|door|motion
+        Broker-->>Backend: Forward subscribed messages
+        Backend->>Backend: Update SmartHomeState
+        UI->>Backend: GET /api/latest
+        Backend-->>UI: Latest state JSON
+    end
+
+    UI->>Backend: POST /api/control {device, value}
+    Backend->>Broker: smarthome/commands/device
+    Broker-->>Sim: Command message
+    Sim->>Broker: Updated status topic
+    Broker-->>Backend: Updated status
+    Backend-->>UI: Refreshed value via next poll

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Home IoT Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="background-grid"></div>
+    <main class="app-shell">
+      <header class="header">
+        <div>
+          <p class="eyebrow">Software-Only Simulation</p>
+          <h1>Smart Home IoT Monitoring</h1>
+          <p class="subtitle">Live telemetry via MQTT, Flask REST APIs, and responsive web UI.</p>
+        </div>
+        <div class="endpoint-box">
+          <label for="apiBase">API Base URL</label>
+          <input id="apiBase" type="text" placeholder="https://smarthome-backend.onrender.com" />
+          <button id="saveApiBase">Apply</button>
+        </div>
+      </header>
+
+      <section class="metric-grid">
+        <article class="card metric">
+          <i class="fa-solid fa-temperature-three-quarters"></i>
+          <h2>Temperature</h2>
+          <p id="temperatureValue">--</p>
+          <span class="unit">deg C</span>
+        </article>
+
+        <article class="card metric">
+          <i class="fa-solid fa-droplet"></i>
+          <h2>Humidity</h2>
+          <p id="humidityValue">--</p>
+          <span class="unit">%</span>
+        </article>
+
+        <article class="card state">
+          <h2>Fan</h2>
+          <span id="fanPill" class="pill">Unknown</span>
+        </article>
+
+        <article class="card state">
+          <h2>Light</h2>
+          <span id="lightPill" class="pill">Unknown</span>
+        </article>
+
+        <article class="card state">
+          <h2>Door</h2>
+          <span id="doorPill" class="pill">Unknown</span>
+        </article>
+
+        <article class="card state">
+          <h2>Motion</h2>
+          <span id="motionPill" class="pill">Unknown</span>
+        </article>
+      </section>
+
+      <section class="panel-grid">
+        <article class="card chart-card">
+          <div class="card-head">
+            <h3>Temperature and Humidity Trend</h3>
+            <span id="updatedAt" class="updated-at">Waiting for data...</span>
+          </div>
+          <canvas id="trendChart"></canvas>
+        </article>
+
+        <article class="card api-card">
+          <h3>Quick API Actions</h3>
+          <div class="controls">
+            <button data-device="fan" data-value="true">Fan On</button>
+            <button data-device="fan" data-value="false">Fan Off</button>
+            <button data-device="light" data-value="true">Light On</button>
+            <button data-device="light" data-value="false">Light Off</button>
+            <button data-device="door" data-value="open">Door Open</button>
+            <button data-device="door" data-value="closed">Door Close</button>
+          </div>
+          <pre id="apiResponse" class="api-response">No action yet.</pre>
+        </article>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

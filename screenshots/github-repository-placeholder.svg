@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <rect width="1440" height="900" fill="#0d1117"/>
+  <rect x="50" y="50" width="1340" height="800" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="90" y="120" fill="#c9d1d9" font-family="Segoe UI, Arial" font-size="34" font-weight="700">GitHub Repository View (Placeholder)</text>
+  <text x="90" y="170" fill="#8b949e" font-family="Segoe UI, Arial" font-size="24">Balasubramanian9789 / SmartHome-IoT-Monitoring-System</text>
+  <rect x="90" y="220" width="1260" height="70" rx="8" fill="#21262d"/>
+  <rect x="90" y="310" width="500" height="500" rx="8" fill="#21262d"/>
+  <rect x="610" y="310" width="740" height="500" rx="8" fill="#21262d"/>
+  <text x="110" y="355" fill="#58a6ff" font-family="Consolas, monospace" font-size="22">backend/</text>
+  <text x="110" y="390" fill="#58a6ff" font-family="Consolas, monospace" font-size="22">frontend/</text>
+  <text x="110" y="425" fill="#58a6ff" font-family="Consolas, monospace" font-size="22">docs/</text>
+</svg>

@@ -1,0 +1,27 @@
+flowchart LR
+    subgraph SensorLayer[Sensor Simulation Layer]
+        SIM[sensor_sim.py]
+    end
+
+    subgraph Messaging[MQTT Broker]
+        HMQ[HiveMQ Cloud]
+    end
+
+    subgraph Backend[Backend Service]
+        BR[mqtt_client.py]
+        API[Flask app.py REST API]
+        ST[(In-memory SmartHomeState)]
+        BR --> ST
+        API --> ST
+    end
+
+    subgraph Frontend[Presentation Layer]
+        UI[index.html + script.js + style.css]
+        CH[Chart.js Trend View]
+    end
+
+    SIM -->|publish sensors/status| HMQ
+    API -->|publish commands| HMQ
+    HMQ -->|subscribe sensors/status| BR
+    UI -->|GET/POST /api/*| API
+    UI --> CH

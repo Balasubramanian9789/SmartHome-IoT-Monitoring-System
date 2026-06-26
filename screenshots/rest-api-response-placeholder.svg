@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <rect width="1440" height="900" fill="#f8fafc"/>
+  <rect x="60" y="50" width="1320" height="800" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="100" y="120" font-family="Segoe UI, Arial" font-size="34" font-weight="700" fill="#0f172a">REST API Response (Placeholder)</text>
+  <rect x="100" y="170" width="1240" height="620" rx="10" fill="#0b1020"/>
+  <text x="130" y="230" font-family="Consolas, monospace" font-size="22" fill="#93c5fd">GET /api/latest</text>
+  <text x="130" y="275" font-family="Consolas, monospace" font-size="22" fill="#e2e8f0">{</text>
+  <text x="160" y="315" font-family="Consolas, monospace" font-size="22" fill="#e2e8f0">"temperature": 24.7,</text>
+  <text x="160" y="355" font-family="Consolas, monospace" font-size="22" fill="#e2e8f0">"humidity": 49.3,</text>
+  <text x="160" y="395" font-family="Consolas, monospace" font-size="22" fill="#e2e8f0">"fan": false,</text>
+  <text x="160" y="435" font-family="Consolas, monospace" font-size="22" fill="#e2e8f0">"light": true,</text>
+  <text x="160" y="475" font-family="Consolas, monospace" font-size="22" fill="#e2e8f0">"door": "closed",</text>
+  <text x="160" y="515" font-family="Consolas, monospace" font-size="22" fill="#e2e8f0">"motion": false</text>
+  <text x="130" y="555" font-family="Consolas, monospace" font-size="22" fill="#e2e8f0">}</text>
+</svg>
